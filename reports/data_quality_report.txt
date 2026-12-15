@@ -1,0 +1,85 @@
+DATA QUALITY VALIDATION REPORT
+=============================================
+
+1. DATASET SUMMARY
+------------------------------
+Original records: 9994
+Original columns: 21
+Final records: 9994
+Final columns: 21
+
+2. DATA CLEANING SUMMARY
+------------------------------
+Duplicates removed: 0
+Missing values before cleaning: 0
+Missing category values handled: 0
+
+3. DATA QUALITY CHECKS
+------------------------------
+Required columns present: PASS
+No remaining duplicate records: PASS
+Order dates valid: PASS
+Sales values numeric: PASS
+No missing product categories: PASS
+Order date has datetime type: PASS
+
+4. DATA QUALITY ISSUES
+------------------------------
+Invalid order dates: 0
+Missing or non-numeric sales: 0
+Negative sales values: 0
+Missing or unknown categories: 0
+Remaining duplicates: 0
+
+5. FINAL DATA TYPES
+------------------------------
+row_id: int64
+order_id: str
+order_date: datetime64[us]
+ship_date: datetime64[us]
+ship_mode: str
+customer_id: str
+customer_name: str
+segment: str
+country: str
+city: str
+state: str
+postal_code: int64
+region: str
+product_id: str
+category: str
+sub_category: str
+product_name: str
+sales: float64
+quantity: int64
+discount: float64
+profit: float64
+
+6. MISSING VALUES AFTER CLEANING
+------------------------------
+row_id: 0
+order_id: 0
+order_date: 0
+ship_date: 0
+ship_mode: 0
+customer_id: 0
+customer_name: 0
+segment: 0
+country: 0
+city: 0
+state: 0
+postal_code: 0
+region: 0
+product_id: 0
+category: 0
+sub_category: 0
+product_name: 0
+sales: 0
+quantity: 0
+discount: 0
+profit: 0
+
+7. FINAL RESULT
+------------------------------
+Checks passed: 6/6
+Overall status: PASS
