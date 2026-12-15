@@ -1,0 +1,4 @@
+month_start,year,month,time_index,predicted_revenue,prediction_status
+2018-01-01,2018,1,49,36972.37969022442,Estimated
+2018-02-01,2018,2,50,42140.209029122954,Estimated
+2018-03-01,2018,3,51,47308.038368021604,Estimated

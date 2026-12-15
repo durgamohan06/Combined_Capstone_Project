@@ -1,0 +1,33 @@
+
+RETAIL SALES - MODEL EVALUATION REPORT
+============================================
+
+Model: Linear Regression
+
+Dataset Summary:
+----------------
+Total monthly records: 48
+Training records: 38
+Testing records: 10
+
+Date Range:
+-----------
+First month: 2014-01-01
+Latest month: 2017-12-01
+
+Evaluation Metrics:
+-------------------
+Mean Absolute Error (MAE): 11471.40
+Root Mean Squared Error (RMSE): 16993.94
+R2 Score: 0.4768
+
+Interpretation:
+---------------
+MAE measures the average absolute prediction error.
+RMSE penalizes larger prediction errors.
+R2 measures how well the model explains variation
+in the test dataset.
+
+These metrics evaluate historical test predictions.
+They do not guarantee future prediction accuracy.
+
